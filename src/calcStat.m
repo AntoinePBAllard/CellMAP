@@ -3,7 +3,6 @@
 % INPUT:
 % field to update
 % data
-% pixel for conversion
 
 function field = calcStat(field,data)
 n = size(data,1);
@@ -32,4 +31,4 @@ field.Datapoints = n;
 field.HistoSem = std(data(:),'omitnan')/sqrt(n);
 field.HistoGeostd = exp(std(log(data(:)),'omitnan'));
 p = [.1 .25 .5 .75 .9];
-field.HistoQuantile = quantile(data(:),p);
+field.HistoQuantile = quantile(data(~isnan(data(:))),p);
