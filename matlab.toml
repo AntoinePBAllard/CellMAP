@@ -28,10 +28,10 @@ supported-platforms = [
     "macos",
 ]
 display-name = "CellMAP"
-version = "1.4.6"
+version = "1.4.7"
 id = "22a12702-d084-4cfb-a6c5-f5e56df80d3b"
 use-license-bsd = false
-lastAccessed = "1790348140001"
+lastAccessed = "1790351794738"
 provider.name = "Antoine Allard"
 provider.email = "antoine.allard@u-bordeaux.fr"
 provider.organization = "Université de Bordaux"
