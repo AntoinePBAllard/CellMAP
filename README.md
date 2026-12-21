@@ -5,6 +5,7 @@ History:
 - 2026-03-13: correction to load data of size (n,m); add url link to paper and readme; add popup if unable to read data; fix pixel value.
 - 2026-03-17: fix VarName problem with loading forces (use start time); add ROI for statistics; improve map and histo display with min and max as initial values
 - 2026-09-24: fix opening of images larger than 200x200; clarify installation process in readme.
+- 2026-12-14: fix for quantile measurements
 
 Remains to be done:
 - check forces for data of size (n,m);
